@@ -33,10 +33,13 @@ Organization: alienwebshop.com [685489917344] (customer: C0396o3ey)
 
    * alienewbshop-test-project01:
       + added project to organization 685489917344.
+      + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
 
    * alienewbshop-test-project02:
       + added project to organization 685489917344.
+      + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
 
    * alienewbshop-test-project03:
       + added project to organization 685489917344.
+      + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
 ```
