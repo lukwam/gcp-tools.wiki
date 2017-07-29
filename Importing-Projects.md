@@ -1,10 +1,10 @@
 If you created GCP projects before the [introduction of the Organization resource](https://cloudplatform.googleblog.com/2016/10/whats-new-with-Google-Cloud-Resource-Manager-and-other-IAM-news.html), you may have projects that are owned by your G Suite users but which are not part of your [Organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization).
 
 The **import_projects.py** script will handle the following:
-1. Retrieve a list of users in your G Suite domain
-2. For each user, retrieve a list of GCP projects that the user can see
-3. Identify active projects that are 1) owned a domain user and 2) are not part of an organization
-4. Display a list of all of these domain projects without an organization
+1. Retrieve a list of users in your G Suite domain.
+2. For each user, retrieve a list of GCP projects that the user can see.
+3. Identify active projects that are 1) owned a domain user and 2) are not part of an organization.
+4. Display a list of projects to be added to the organization.
 5. Ask for confirmation to proceed.
 6. Add a service account as an owner of each project.
 7. Add each project to the organization.
