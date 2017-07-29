@@ -23,6 +23,7 @@ Instead, we must use a [service account](https://developers.google.com/identity/
     
     [Admin SDK](https://console.cloud.google.com/apis/api/admin.googleapis.com/overview)
     [Google Cloud Resource Manager API](https://console.cloud.google.com/apis/api/cloudresourcemanager.googleapis.com/overview)
+
 3. [Delegate domain-wide authority](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) to the service account
 4. Grant the service account the following scopes:
     
