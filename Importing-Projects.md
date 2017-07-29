@@ -1,0 +1,1 @@
+If you created projects before you the introduction of the IAM Organization, you may have projects that are owned by your G Suite users but which are not part of your Organization.
