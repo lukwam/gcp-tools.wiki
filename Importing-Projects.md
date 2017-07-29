@@ -18,8 +18,9 @@ Instead, we must use a [service account](https://developers.google.com/identity/
 
 ### Service Account
 1. [Create a service account](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#creatinganaccount).
-2. [Delegate domain-wide authority](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) to the service account
-3. Grant the service account the following scopes:
+2. Store the service account JSON file as `serviceaccount.json` in the root of the gcp-tools directory.
+3. [Delegate domain-wide authority](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) to the service account
+4. Grant the service account the following scopes:
     
     https://www.googleapis.com/auth/admin.directory.user,
     https://www.googleapis.com/auth/cloud-platform
