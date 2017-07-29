@@ -10,7 +10,7 @@ The **import_projects.py** script will handle the following:
 7. Add each project to the organization.
 
 ## Configuration
-This script can not use the [Application Default Credentials](https://developers.google.com/identity/protocols/application-default-credentials#callingpython), because it needs access to do the following things:
+This script cannot use the [Application Default Credentials](https://developers.google.com/identity/protocols/application-default-credentials#callingpython), because it needs access to do the following things:
 * use a superadmin account to request a list of all users in your G Suite domain (Admin SDK Directory API)
 * use each user account to view/update projects (Cloud Resource Manager API)
 
