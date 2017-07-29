@@ -1,4 +1,4 @@
-If you created projects before you the introduction of the IAM Organization, you may have projects that are owned by your G Suite users but which are not part of your Organization.
+If you created projects before the introduction of the IAM Organization, you may have projects that are owned by your G Suite users but which are not part of your Organization.
 
 The **import_projects.py** script will handle the following:
 1. Retrieve a list of users in your G Suite domain
