@@ -42,4 +42,6 @@ Organization: mydomain.com [685489917344] (customer: C0396o3ey)
    * mydomain-test-project03:
       + added project to organization 685489917344.
       + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
+
+Done.
 ```
