@@ -17,9 +17,9 @@ Found 13 users in domain.
 
 Scanning all users for projects without a parent...
   karlsson@mydomain.com:
-    * alienewbshop-test-project01: mydomain-test-project01 [367392543796] (ACTIVE)
-    * alienewbshop-test-project02: mydomain-test-project02 [746509671927] (ACTIVE)
-    * alienewbshop-test-project03: mydomain-test-project03 [216920026645] (ACTIVE)
+    * MyDomain Test Project 1: mydomain-test-project01 [367392543796] (ACTIVE)
+    * MyDomain Test Project 2: mydomain-test-project02 [746509671927] (ACTIVE)
+    * MyDomain Test Project 3: mydomain-test-project03 [216920026645] (ACTIVE)
 
 Found 3 projects to import:
    * mydomain-test-project01 (karlsson@mydomain.com)
