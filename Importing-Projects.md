@@ -16,7 +16,7 @@ This script cannot use the [Application Default Credentials](https://developers.
 
 Instead, we must use a [service account](https://developers.google.com/identity/protocols/OAuth2ServiceAccount).
 
-### Service Account
+### Configure Service Account
 1. [Create a service account](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#creatinganaccount).
 2. Save the service account JSON file as `gcp-tools/serviceaccount.json`.
 3. [Delegate domain-wide authority](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) to the service account
