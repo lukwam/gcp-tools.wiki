@@ -13,6 +13,7 @@ The **import_projects.py** script will handle the following:
 This script can not use the Application Default Credentials, because it needs access to do the following things:
 * use a superadmin account to request a list of all users in your G Suite domain (Admin SDK Directory API)
 * use each user account to view/update projects (Cloud Resource Manager API)
+
 So, it requires you to create a service account.
 
 
