@@ -36,9 +36,9 @@ Found 13 users in domain.
 
 Scanning all users for projects without a parent...
   karlsson@mydomain.com:
-    * MyDomain Test Project 1: mydomain-test-project01 [367392543796] (ACTIVE)
-    * MyDomain Test Project 2: mydomain-test-project02 [746509671927] (ACTIVE)
-    * MyDomain Test Project 3: mydomain-test-project03 [216920026645] (ACTIVE)
+    * MyDomain Test Project 1: mydomain-test-project01 [367391543796] (ACTIVE)
+    * MyDomain Test Project 2: mydomain-test-project02 [746509631927] (ACTIVE)
+    * MyDomain Test Project 3: mydomain-test-project03 [216921026845] (ACTIVE)
 
 Found 3 projects to import:
    * mydomain-test-project01 (karlsson@mydomain.com)
@@ -48,19 +48,19 @@ Found 3 projects to import:
 Preparing to move 3 projects into org: mydomain.com...
    ---> Are you sure you want to continue? [y/N]: y
 
-Organization: mydomain.com [685489917344] (customer: C0396o3ey)
+Organization: mydomain.com [685481217344] (customer: C0392o3bz)
 
    * mydomain-test-project01:
       + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
-      + added project to organization 685489917344.
+      + added project to organization 685481217344.
 
    * mydomain-test-project02:
       + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
-      + added project to organization 685489917344.
+      + added project to organization 685481217344.
 
    * mydomain-test-project03:
       + added gcp-tools@ltk-gcp-tools.iam.gserviceaccount.com as project owner.
-      + added project to organization 685489917344.
+      + added project to organization 685481217344.
 
 Done.
 ```
