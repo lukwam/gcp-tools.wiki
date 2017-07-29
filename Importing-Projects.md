@@ -14,7 +14,14 @@ This script cannot use the [Application Default Credentials](https://developers.
 * use a [Super Admin account](https://support.google.com/a/answer/2405986) to request a list of all users in your G Suite domain ([Admin SDK Directory API](https://developers.google.com/admin-sdk/directory/v1/guides/manage-users#get_all_users))
 * use each user account to view/update projects ([Cloud Resource Manager API](https://cloud.google.com/resource-manager/reference/rest/))
 
-So, it requires you to create a service account.
+Instead, we must use a [service account](https://developers.google.com/identity/protocols/OAuth2ServiceAccount).
+
+### Service Account
+1 [Create a service account](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#creatinganaccount)
+2 [Delegate domain-wide authority](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) to the service account
+3 Grant the service account the following scopes:
+     https://www.googleapis.com/auth/admin.directory.user,
+     https://www.googleapis.com/auth/cloud-platform
 
 
 ## Example Run
