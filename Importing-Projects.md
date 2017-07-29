@@ -23,9 +23,10 @@ Instead, we must use a [service account](https://developers.google.com/identity/
     [Admin SDK](https://console.cloud.google.com/apis/api/admin.googleapis.com/overview)  
     [Google Cloud Resource Manager API](https://console.cloud.google.com/apis/api/cloudresourcemanager.googleapis.com/overview)  
 4. [Delegate domain-wide authority](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#delegatingauthority) to the service account
-5. Grant the service account the following scopes:  
+5. Grant the service account the following scopes in G Suite:  
     https://www.googleapis.com/auth/admin.directory.user,  
     https://www.googleapis.com/auth/cloud-platform  
+6. Add the service account as a **Project Creator** on your organization resource.
 
 
 ## Example Run
