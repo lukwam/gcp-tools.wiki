@@ -19,7 +19,7 @@ Instead, we must use a [service account](https://developers.google.com/identity/
 ### Configure Service Account
 1. [Create a service account](https://developers.google.com/identity/protocols/OAuth2ServiceAccount#creatinganaccount).
 2. Save the service account JSON file as `gcp-tools/serviceaccount.json`.
-3. Enable the following APIs in the [cloud console](https://console.cloud.google.com/apis/dashboard)  
+3. Enable the following APIs in the [cloud console](https://console.cloud.google.com/apis/dashboard): 
     [Admin SDK](https://console.cloud.google.com/apis/api/admin.googleapis.com/overview)  
     [Google Cloud Resource Manager API](https://console.cloud.google.com/apis/api/cloudresourcemanager.googleapis.com/overview)  
 
