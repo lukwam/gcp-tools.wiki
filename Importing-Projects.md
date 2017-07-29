@@ -9,7 +9,7 @@ The **import_projects.py** script will handle the following:
 6. Add a service account as an owner of each project.
 7. Add each project to the organization.
 
-## Configuration
+## Authentication
 This script cannot use the [Application Default Credentials](https://developers.google.com/identity/protocols/application-default-credentials#callingpython), because it needs access to do the following things:
 * use a [Super Admin account](https://support.google.com/a/answer/2405986) to request a list of all users in your G Suite domain ([Admin SDK Directory API](https://developers.google.com/admin-sdk/directory/v1/guides/manage-users#get_all_users))
 * use each user account to view/update projects ([Cloud Resource Manager API](https://cloud.google.com/resource-manager/reference/rest/))
